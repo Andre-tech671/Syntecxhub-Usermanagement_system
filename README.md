@@ -13,14 +13,18 @@ Key features:
 ## Project Structure
 
 ```
-Task-6-User-Management-REST-API-App-main/
+Syntecxhub-Usermanagement_system/
 ├── .gitignore
 ├── project.txt
 ├── README.md
 ├── backend/
 │   ├── package-lock.json
 │   ├── package.json
-│   └── server.js
+│   ├── server.js
+│   ├── models/
+│   │   └── User.js
+│   └── routes/
+│       └── users.js
 └── frontend/
     ├── .gitignore
     ├── eslint.config.js
@@ -54,7 +58,7 @@ The application follows a client-server architecture:
 
 - **Backend**: A RESTful API server built with Node.js and Express. It processes requests, validates data, manages the in-memory user store, and returns JSON responses. Middleware includes CORS for cross-origin requests, JSON parsing, and request logging.
 
-- **Data Storage**: An in-memory array stores user data. This is not persistent across server restarts, emphasizing the need for a database in production.
+- **Data Storage**: MongoDB with Mongoose for data persistence. User data is stored in a MongoDB database, ensuring persistence across server restarts and scalability for production use.
 
 ### Components
 
@@ -97,14 +101,21 @@ This flow ensures separation of concerns, with the frontend focusing on presenta
 ### Backend Setup
 1. Navigate to the backend directory:
    ```
-   cd Projects For Internships/Task 6_ Build_Fullstack_App/backend
+   cd backend
    ```
 2. Install dependencies:
    ```
    npm install
    ```
-   This installs Express, CORS, Dotenv, Joi, and Morgan.
-3. (Optional) Create a `.env` file for environment variables (e.g., PORT=5000).
+   This installs Express, CORS, Dotenv, Joi, Morgan, and Mongoose.
+3. Set up MongoDB:
+   - Create a MongoDB Atlas account and cluster, or set up a local MongoDB instance.
+   - Create a `.env` file in the backend directory with your MongoDB connection string:
+     ```
+     MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/dbname
+     PORT=5000
+     ```
+     Replace with your actual MongoDB URI.
 
 ### Frontend Setup
 1. Navigate to the frontend directory:
