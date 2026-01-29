@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project is a full-stack user management application designed to demonstrate building a RESTful API with CRUD operations. It consists of a React frontend for user interaction and a Node.js/Express backend for handling API requests. The app allows users to create, read, update, and delete user records (name, email, age). The backend uses an in-memory data store for simplicity, making it ideal for development and testing. CORS is enabled for local development to allow the frontend to communicate with the backend.
+This project is a full-stack user management application designed to demonstrate building a RESTful API with CRUD operations. It consists of a React frontend for user interaction and a Node.js/Express backend for handling API requests. The app allows users to create, read, update, and delete user records (name, email, age). The backend uses MongoDB with Mongoose for data persistence, making it suitable for development and production. CORS is enabled for local development to allow the frontend to communicate with the backend.
 
 Key features:
 - Create, read, update, and delete users.
@@ -207,4 +207,4 @@ This app serves as a foundation for more advanced features. Potential improvemen
 - **Deployment**: Containerize with Docker and deploy to platforms like Heroku or Vercel.
 - **Security**: Add rate limiting, input sanitization, and HTTPS.
 
-If you'd like to implement any of these, let me know for guidance!
+
